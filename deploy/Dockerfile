@@ -36,6 +36,8 @@ RUN apt-get -q update -y \
     python3-boto3 \
     python3-botocore \
     python3-kubernetes \
+    python3-yamale \
+    yamllint \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
